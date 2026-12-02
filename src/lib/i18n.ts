@@ -1,0 +1,110 @@
+import type { Lang } from "@/lib/types";
+
+export const UI = {
+  brand: { th: "เดอะ คริสต์มาส วิธิน", en: "The Christmas Within" },
+  year: { th: "2026", en: "2026" },
+  coverKicker: {
+    th: "เรื่องราวคริสต์มาสแบบอินเทอร์แอกทีฟ",
+    en: "An interactive Christmas story",
+  },
+  coverTitle: { th: "คริสต์มาสที่อยู่ในตัวคุณ", en: "The Christmas Within" },
+  coverSubtitle: {
+    th: "เรื่องราว 13 คำถาม ที่จะพาคุณกลับไปพบสิ่งที่อาจลืมไปแล้วว่าตัวเองมี",
+    en: "Thirteen questions that lead you back to something you may have forgotten you carry.",
+  },
+  nameLabel: {
+    th: "ให้ตะเกียงเรียกคุณว่าอะไร?",
+    en: "What should the lantern call you?",
+  },
+  namePlaceholder: { th: "ชื่อของคุณ", en: "Your name" },
+  optional: { th: "ไม่บังคับ", en: "optional" },
+  start: { th: "จุดตะเกียง", en: "Light the lantern" },
+  begin: { th: "เปิดเรื่อง", en: "Begin" },
+  coverHint: { th: "แตะเพื่อก้าวเข้าไปในคืนคริสต์มาส", en: "Tap to step into Christmas night" },
+  nameStepTitle: { th: "ก่อนประตูจะเปิด", en: "Before the door opens" },
+  nameStepBody: {
+    th: "ตะเกียงอยากรู้ว่าจะเรียกคุณว่าอะไร — จะข้ามไปก็ได้",
+    en: "The lantern would like to know what to call you. You can skip this.",
+  },
+  continueSaved: { th: "เล่นต่อจากจุดที่หยุดไว้", en: "Continue where you left off" },
+  startOver: { th: "เริ่มใหม่ตั้งแต่ต้น", en: "Start over" },
+  resumeNote: { th: "ตะเกียงยังจำคำตอบของคุณได้", en: "The lantern still remembers your answers" },
+  langLabel: { th: "ภาษา", en: "Language" },
+  thai: { th: "ไทย", en: "ไทย" },
+  english: { th: "EN", en: "EN" },
+  minutes: { th: "ใช้เวลาประมาณ 8–10 นาที", en: "About 8–10 minutes" },
+  headphones: { th: "แนะนำให้ใส่หูฟัง", en: "Headphones recommended" },
+
+  continue: { th: "ไปต่อ", en: "Continue" },
+  back: { th: "ย้อนกลับ", en: "Back" },
+  chooseOne: { th: "เลือกคำตอบที่ใกล้กับคุณที่สุด", en: "Choose the answer that feels most like you" },
+  questionOf: { th: "คำถาม", en: "Question" },
+  of: { th: "จาก", en: "of" },
+  reveal: { th: "เปิดเผย Christmas Soul", en: "Reveal my Christmas Soul" },
+  chapter: { th: "บท", en: "Chapter" },
+  menu: { th: "เมนู", en: "Menu" },
+  close: { th: "ปิด", en: "Close" },
+  resumeTitle: { th: "ทำต่อจากเดิมไหม?", en: "Continue where you left off?" },
+  resumeBody: {
+    th: "ตะเกียงจำคำตอบของคุณได้ — กลับไปยังจุดที่หยุดไว้ได้เลย",
+    en: "The lantern remembers your answers. You can pick up right where you stopped.",
+  },
+  resume: { th: "เล่นต่อ", en: "Resume" },
+  restart: { th: "เริ่มใหม่", en: "Start over" },
+  restartConfirm: {
+    th: "เริ่มใหม่จะล้างคำตอบทั้งหมด แน่ใจไหม?",
+    en: "Starting over clears every answer. Are you sure?",
+  },
+  cancel: { th: "ยกเลิก", en: "Cancel" },
+  soundOn: { th: "เสียงเปิด", en: "Sound on" },
+  soundOff: { th: "เสียงปิด", en: "Sound off" },
+  sound: { th: "เสียง", en: "Sound" },
+  saved: { th: "บันทึกความคืบหน้าแล้ว", en: "Progress saved" },
+  answered: { th: "ตอบแล้ว", en: "answered" },
+
+  resultKicker: { th: "Christmas Soul ของคุณคือ", en: "Your Christmas Soul is" },
+  resultAlso: { th: "ยังมีอีกส่วนหนึ่งของ", en: "There is also a little of" },
+  resultAlsoTail: { th: "อยู่ในตัวคุณ", en: "in you" },
+  gift: { th: "ของขวัญจากตะเกียง", en: "A gift from the lantern" },
+  personalNote: { th: "ข้อความถึงคุณ", en: "A note for you" },
+  closing: { th: "ก่อนปิดไฟคืนนี้", en: "Before the lights go out" },
+  share: { th: "แชร์ผลลัพธ์", en: "Share result" },
+  saveImage: { th: "บันทึกรูป", en: "Save image" },
+  shareCopied: { th: "คัดลอกข้อความแล้ว", en: "Copied to clipboard" },
+  shareFailed: { th: "แชร์ไม่ได้ในเบราว์เซอร์นี้", en: "Sharing is not available in this browser" },
+  playAgain: { th: "เล่นอีกครั้ง", en: "Play again" },
+  home: { th: "กลับหน้าแรก", en: "Back to home" },
+  sharedBy: { th: "สำหรับ", en: "For" },
+  takeQuiz: { th: "ลองทำแบบทดสอบของคุณเอง", en: "Take the quiz yourself" },
+  resultGeneric: {
+    th: "นี่คือหนึ่งในแปด Christmas Souls จากเรื่องราว The Christmas Within",
+    en: "One of eight Christmas Souls from The Christmas Within.",
+  },
+  footer: {
+    th: "แรงบันดาลใจจาก A Christmas Carol ของ Charles Dickens",
+    en: "Inspired by A Christmas Carol by Charles Dickens",
+  },
+  privacy: { th: "ความเป็นส่วนตัว", en: "Privacy" },
+  credits: { th: "เครดิต", en: "Credits" },
+  errorTitle: { th: "มีอะไรขวางแสงอยู่", en: "Something blocked the light" },
+  errorBody: {
+    th: "ลองโหลดใหม่อีกครั้ง ตะเกียงยังอยู่ตรงนี้",
+    en: "Try loading again. The lantern is still here.",
+  },
+  retry: { th: "ลองอีกครั้ง", en: "Try again" },
+  revealing: { th: "ตะเกียงกำลังอ่านใจคุณ…", en: "The lantern is listening…" },
+  rotateTitle: { th: "หมุนโทรศัพท์กลับตั้ง", en: "Turn your phone upright" },
+  rotateBody: {
+    th: "เรื่องนี้ถูกออกแบบมาให้อ่านแนวตั้ง จะได้ไม่พลาดรายละเอียดเล็ก ๆ",
+    en: "This story is designed to be read upright, so you don't miss the small details.",
+  },
+  continueAnyway: { th: "อ่านต่อในแนวนอน", en: "Continue anyway" },
+  homeConfirm: {
+    th: "กลับหน้าแรก? ความคืบหน้าจะยังถูกบันทึกไว้",
+    en: "Go home? Your progress will be saved.",
+  },
+} as const satisfies Record<string, Record<Lang, string>>;
+
+export type UIKey = keyof typeof UI;
+
+export const t = (key: UIKey, lang: Lang): string => UI[key][lang];
